@@ -37,4 +37,4 @@ Proyecto de Business Intelligence end-to-end desarrollado en **Power BI** sobre 
 ---
 
 ## 📂 Archivos del Repositorio
-* `Olist_Ecommerce_Dashboard.pbix`: Archivo fuente completo de Power BI Desktop (modelo de datos, consultas Power Query, medidas DAX y visualizaciones).
+* **[Descargar archivo fuente de Power BI (.pbix) — Versión v1.0](https://github.com/hirammachado04/Olist-Ecommerce-PowerBI-Dashboard/releases/tag/v1.0)**: Incluye el modelo relacional completo, transformaciones en Power Query, medidas DAX y las 3 páginas del reporte.
